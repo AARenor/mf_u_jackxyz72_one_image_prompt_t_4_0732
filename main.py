@@ -6,7 +6,7 @@ TEXT = "A {subject} on a kitchen table with a pale water ring beside it.\nA pale
 
 
 def output_dir() -> Path:
-    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    return Path(os.environ.get("MAKEFUN_OUTPUT_DIR") or os.environ.get("OUTPUT_DIR", "/output"))
 
 
 def main() -> None:
